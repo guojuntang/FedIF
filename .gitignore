@@ -1,0 +1,11 @@
+data
+.vscode
+save
+*/__pycache__/*
+nohup.out
+test.py
+out.*
+*.out
+results
+results_old
+script*
